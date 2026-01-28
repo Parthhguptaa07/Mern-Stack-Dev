@@ -1,0 +1,83 @@
+
+/* 1. Immersive Background */
+body {
+  text-align: center;
+  /* Deep radial gradient for focus */
+  background: radial-gradient(circle, #2b1055, #011F3F);
+  /* Fixes the height to fill screen */
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-family: 'Press Start 2P', cursive;
+}
+
+/* 2. Neon Typography */
+#level-title {
+  font-size: 3rem;
+  margin-bottom: 50px;
+  color: #FEF2BF;
+  text-shadow: 0 0 10px #FEF2BF, 0 0 20px #FFD700; /* Glowing text */
+}
+
+/* 3. The Game Board Container */
+.container {
+  display: block;
+  width: 50%;
+  max-width: 600px; /* Prevents it from getting too wide on big screens */
+  margin: auto;
+  position: relative;
+}
+
+/* 4. The Buttons (The Main Event) */
+.btn {
+  margin: 20px;
+  display: inline-block;
+  height: 180px;
+  width: 180px;
+  border-radius: 25px; /* Smoother corners */
+  border: 4px solid rgba(0, 0, 0, 0.2); /* Subtle border */
+  cursor: pointer;
+  
+  /* This gives the buttons a 3D "unpressed" look */
+  box-shadow: 0 10px 0 #000, 0 10px 20px rgba(0,0,0,0.5); 
+  transition: all 0.1s; /* Smooth animation */
+}
+
+/* 5. Specific Button Colors (Glassy Look) */
+.green {
+  background: linear-gradient(145deg, #00c853, #009624);
+}
+
+.red {
+  background: linear-gradient(145deg, #ff1744, #d50000);
+}
+
+.yellow {
+  background: linear-gradient(145deg, #ffea00, #ffd600);
+}
+
+.blue {
+  background: linear-gradient(145deg, #2979ff, #2962ff);
+}
+
+/* 6. The "Pressed" Effect (Animation) */
+.pressed {
+  /* Push the button down */
+  transform: translateY(10px);
+  
+  /* Remove the 3D shadow (because it's pressed flat) and add GLOW */
+  box-shadow: 0 0 0 #000, 0 0 30px white, inset 0 0 20px rgba(0,0,0,0.2);
+  
+  /* Lighten the color slightly */
+  filter: brightness(1.3); 
+}
+
+/* Game Over Background Flash */
+.game-over {
+  background-color: #a30000;
+  opacity: 0.8;
+}
